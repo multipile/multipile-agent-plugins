@@ -1,6 +1,6 @@
 # gitrepo
 
-Skills for working in a git repository that declares piles: subtrees with a `.pile/` directory whose `intent.md` says why each is one thing. The skills hold no workflow of their own. Each says when it applies, and sends the agent to [`pile`](https://github.com/multipile/pile-cli), the multipile command line, whose guide, `pile guide`, carries every workflow and reference page.
+Skills for working in a git repository that declares piles: subtrees declared in a `.pile/` directory, whose `intent.md` says why each is one thing. The skills hold no workflow of their own. Each says when it applies, and sends the agent to [`pile`](https://github.com/multipile/pile-cli), the multipile command line, whose guide, `pile guide`, carries every workflow and reference page.
 
 So the plugin needs `pile`:
 

@@ -1,6 +1,6 @@
 ---
 name: pile-intent
-description: Writes or fixes a pile's intent, the `.pile/intent.md` that says why a subtree of a git repository is one thing. Use this skill when an intent is missing or still a question, when a pile was just declared, when `pile doctor` reports `intent-unanswered`, when a change has made an intent untrue, or when the user asks to write, rewrite, sharpen or check an intent, or to say what a pile is for.
+description: Writes or fixes a pile's intent, the `intent.md` in its `.pile/` or in `.pile/piles/<name>/`, that says why a subtree of a git repository is one thing. Use this skill when an intent is missing or still a question, when a pile was just declared, when `pile doctor` reports `intent-unanswered`, when a change has made an intent untrue, or when the user asks to write, rewrite, sharpen or check an intent, or to say what a pile is for.
 ---
 
 # Write a pile's intent
