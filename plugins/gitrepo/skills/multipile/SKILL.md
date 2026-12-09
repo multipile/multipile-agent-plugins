@@ -46,7 +46,7 @@ Carry it out from the top, before the first edit. It finds the pile each path is
 | declare a pile in its directory or centrally, or move one from one layout to the other | `pile guide gitpile-layouts` | `pile-refine` |
 | decide whether a subtree is one pile | `pile guide boundaries` | |
 | report a boundary that looks untrue | `pile guide boundary-note` | |
-| write a link, a type, an aux pile or a diagram | `pile guide links`, `types`, `aux`, `diagrams` | |
+| write a link, a type, an aux pile or a diagram, or declare a property or a measure | `pile guide links`, `types`, `aux`, `diagrams`, `properties` | |
 | find out which command reads what | `pile guide reading` | |
 | ask a question of what the repository declares, or write what a diagram should show | `pile guide query` | |
 | see every page | `pile guide --list` | |
