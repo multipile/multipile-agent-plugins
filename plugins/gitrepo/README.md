@@ -16,7 +16,7 @@ Without it, a skill says that `pile` is missing and how to install it, and insta
 | :- | :- | :- |
 | `multipile` | a repository holds a `.pile/` directory, or piles, an intent or multipile come up; before the first edit | `pile guide`, `pile guide start-a-change` |
 | `pile-commit` | before every commit | `pile guide commit-a-change` |
-| `pile-review` | a pull request or a branch is to be reviewed, or a change read, pile by pile | `pile gitdiff`, `pile guide review` |
+| `pile-review` | a pull request or a branch is to be reviewed, or a change read, pile by pile | `pile gitdiff`, `pile impact`, `pile guide review` |
 | `pile-intent` | an intent is missing, still a question, or untrue | `pile guide write-an-intent` |
 | `pile-adopt` | a project with no piles is to be laid out in piles | `pile guide adopt` |
 | `pile-refine` | the piles a repository declares are to be improved | `pile guide refine` |
