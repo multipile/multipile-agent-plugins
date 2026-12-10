@@ -49,7 +49,7 @@ Three dots compare from where the head left the base. Each changed pile comes wi
 pile guide review
 ```
 
-Follow it from the top, in order, and never from memory. It prints `pile guide reading` and `pile guide quality` with it. Its first two steps are what you just did. Its other steps read each changed pile with `pile show <pile>`, compare each rewritten intent with `pile show <pile> --at origin/<base>`, hold each link to its type, and ask `pile doctor`.
+Follow it from the top, in order, and never from memory. It prints `pile guide reading` and `pile guide quality` with it. Its first two steps are what you just did. Its other steps ask `pile impact origin/<base>...HEAD` for the change's blast radius on each measure the repository declares, read each changed pile with `pile show <pile>`, the piles at the blast radius more closely, compare each rewritten intent with `pile show <pile> --at origin/<base>`, hold each link to its type, and ask `pile doctor`.
 
 Give each changed pile its two answers, the task and its intent, as `pile guide quality` says.
 
@@ -57,7 +57,7 @@ To read a change without judging it, carry out `pile guide read-a-change` instea
 
 ## 5. Hand the review back
 
-Hand back findings, and nothing else, in the shape `pile guide quality` shows. A pile with no finding is not listed. Leave out the `pile gitdiff` table, and doctor unless it found something.
+Hand back the blast radius, where the repository declares a measure, then the findings, and nothing else, in the shape `pile guide quality` shows. A pile is named only where it has a finding. Leave out the `pile gitdiff` table, and doctor unless it found something.
 
 Give the review to the user in the session. Post nothing unless they asked.
 
