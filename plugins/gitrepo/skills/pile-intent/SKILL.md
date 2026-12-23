@@ -5,7 +5,7 @@ description: Writes or fixes a pile's intent, the `intent.md` in its `.pile/` or
 
 # Write a pile's intent
 
-An intent is a claim, not a topic or a role: its headline says what the pile owns or hides, so that a stranger can say whether a new file belongs. You draft it, and a person decides. A plausible intent that nobody approved is worse than none.
+An intent says why the pile is one thing. You draft it, and a person decides. A plausible intent that nobody approved is worse than none.
 
 ## 1. Make sure `pile` is there
 
@@ -21,7 +21,7 @@ If it answers nothing, say that `pile` is not installed, and how to get it: `bre
 pile guide write-an-intent
 ```
 
-Follow it from the top, in order. It prints `pile guide intent` with it: what an intent says, the shape it takes, and the tests a draft is held to. Its steps read the pile with `pile show <pile>` and `pile files <pile>`, and check the draft with `pile doctor`.
+Follow it from the top, in order. It prints `pile guide intent` with it, which says how much an intent has to say. Its steps read the pile with `pile show <pile>` and `pile files <pile>`, and check the draft with `pile doctor`.
 
 ## 3. Stop for the person
 

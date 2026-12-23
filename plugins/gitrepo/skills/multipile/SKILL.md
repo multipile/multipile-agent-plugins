@@ -1,6 +1,6 @@
 ---
 name: multipile
-description: Guides work in a git repository that declares piles, subtrees declared in a `.pile/` directory, their own or one under `.pile/piles/` at the top, whose `intent.md` says why each is one thing. Use this skill whenever a repository holds a `.pile/` directory, at the start of a session there, and before the first edit of any file, even if the user does not mention piles. Also use it when the user, an AGENTS.md or a task names piles, a pile's intent, a `.pile/` file, `pile` or multipile, or asks which pile a file is in or what a pile is for. For a commit, a review, an intent, or laying out or refining piles, use the `pile-` skill for that.
+description: Guides work in a git repository that declares piles, subtrees declared in a `.pile/` directory, their own or one under `.pile/piles/` at the top, whose `intent.md` says why each is one thing. Use this skill whenever a repository holds a `.pile/` directory, at the start of a session there, and before the first edit of any file, even if the user does not mention piles. Also use it when the user, an AGENTS.md or a task names piles, a pile's intent, a `.pile/` file, `pile` or multipile, or asks which pile a file is in or what a pile is for. For a commit, a review, an intent, or adopting or refining piles, use the `pile-` skill for that.
 ---
 
 # Working in a repository of piles
@@ -41,7 +41,7 @@ Carry it out from the top, before the first edit. It finds the pile each path is
 | commit | `pile guide commit-a-change` | `pile-commit` |
 | review a pull request or a branch, or read somebody's change | `pile guide review`, `pile guide read-a-change` | `pile-review` |
 | write an intent, or fix one that is untrue | `pile guide write-an-intent` | `pile-intent` |
-| lay a project with no piles out in piles | `pile guide adopt` | `pile-adopt` |
+| bring piles to a project that declares none | `pile guide adopt` | `pile-adopt` |
 | improve the piles a repository declares | `pile guide refine` | `pile-refine` |
 | declare a pile in its directory or centrally, or move one from one layout to the other | `pile guide gitpile-layouts` | `pile-refine` |
 | decide whether a subtree is one pile | `pile guide boundaries` | |

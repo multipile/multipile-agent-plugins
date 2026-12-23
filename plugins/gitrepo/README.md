@@ -18,7 +18,7 @@ Without it, a skill says that `pile` is missing and how to install it, and insta
 | `pile-commit` | before every commit | `pile guide commit-a-change` |
 | `pile-review` | a pull request or a branch is to be reviewed, or a change read, pile by pile | `pile gitdiff`, `pile impact`, `pile guide review` |
 | `pile-intent` | an intent is missing, still a question, or untrue | `pile guide write-an-intent` |
-| `pile-adopt` | a project with no piles is to be laid out in piles | `pile guide adopt` |
+| `pile-adopt` | piles are to be brought to a project that declares none | `pile guide adopt` |
 | `pile-refine` | the piles a repository declares are to be improved | `pile guide refine` |
 
 `pile-review` makes locally the review that the GitHub Action [`generate-pile-diff-action`](https://github.com/multipile/generate-pile-diff-action) asks an agent for on every pull request. It hands the review back in the session, and posts it only when asked.
