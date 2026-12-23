@@ -49,7 +49,7 @@ Then open any repository that has a `.pile/` directory. The `multipile` skill lo
 
 | Plugin | What it does |
 | :- | :- |
-| [gitrepo](plugins/gitrepo/README.md) | Skills that send the agent to `pile` at the right moment in a git repository that declares piles: before a change, before a commit, to review a pull request by pile, to write an intent, and to lay out or refine the piles. |
+| [gitrepo](plugins/gitrepo/README.md) | Skills that send the agent to `pile` at the right moment in a git repository that declares piles: before a change, before a commit, to review a pull request by pile, to write an intent, and to adopt or refine piles. |
 
 ## Maintain the marketplace
 

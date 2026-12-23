@@ -1,6 +1,6 @@
 ---
 name: pile-refine
-description: Changes the piles a git repository already declares. It splits, merges, moves, renames, removes or adds a pile, moves files from one pile to another, or moves a pile between declared in its own `.pile/` and declared centrally in `.pile/piles/`. Use this skill when the user asks to refine, restructure or clean up the piles, says a pile is too big or a boundary is in the wrong place, wants to act on a boundary note, or asks to declare a new pile in a repository that already has some, or to keep a pile's declarations at the top of the repository or back in its directory. For a project with no piles yet, use `pile-adopt`.
+description: Changes the piles a git repository already declares. It splits, merges, moves, renames, removes or adds a pile, moves files from one pile to another, or moves a pile between declared in its own `.pile/` and declared centrally in `.pile/piles/`. Use this skill when the user asks to refine, restructure or clean up the piles, says a pile is too big or a boundary is in the wrong place, wants to act on a boundary note, or asks to declare a new pile, or the next ones, in a repository that already has some, or to keep a pile's declarations at the top of the repository or back in its directory. For a project with no piles yet, use `pile-adopt`.
 ---
 
 # Refine the piles a repository declares
